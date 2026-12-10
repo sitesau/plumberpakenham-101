@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1191,
+  "structure": "umbrella",
+  "slug": "plumberpakenham-101",
+  "project": "pakenham-plumbing-services-planning-guide-40ed61fb57e48f5c0aafe",
+  "parent_t1_ref": "plumberpakenham-150",
+  "node_role": "feeder",
+  "money_target": "plumberpakenham.au",
+  "primary_kw": "pakenham plumbing services planning guide",
+  "intended_url": "http://pakenham-plumbing-services-planning-guide-40ed61fb57e48f5c0aafe.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "tier": "T2",
+  "writeback_nonce": "e63d655b4c1e0d7b",
+  "links": [
+    {
+      "target_url": "https://sites-e470-2.web.app/pakenham-plumbing-services-049291f07cc7ce2fa7a455b8b4f01e365e2f/",
+      "anchor": "https://sites-e470-2.web.app/pakenham-plumbing-services-049291f07cc7ce2fa7a455b8b4f01e365e2f/",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "url"
+    }
+  ]
+}
